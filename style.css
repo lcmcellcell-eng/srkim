@@ -1,0 +1,75 @@
+body{
+margin:0;
+font-family:Arial;
+background:#0b1120;
+color:white
+}
+
+header{
+text-align:center;
+padding:20px;
+border-bottom:1px solid #1e293b
+}
+
+.logo{
+height:80px;
+animation:giro 8s linear infinite
+}
+
+@keyframes giro{
+0%{transform:rotateY(0)}
+100%{transform:rotateY(360deg)}
+}
+
+nav a{
+color:#38bdf8;
+margin:10px;
+text-decoration:none;
+font-weight:bold
+}
+
+.hero{
+padding:150px 20px;
+text-align:center
+}
+
+.btn{
+background:#38bdf8;
+padding:15px 30px;
+border-radius:8px;
+color:black;
+text-decoration:none;
+font-weight:bold
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+padding:80px 20px
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px
+}
+
+.card{
+background:#020617;
+padding:15px;
+border-radius:10px;
+text-align:center
+}
+
+.card img{
+width:100%;
+height:170px;
+object-fit:cover;
+border-radius:8px
+}
+
+.busca{
+padding:12px;
+width:300px;
+margin-bottom:30px
+}
